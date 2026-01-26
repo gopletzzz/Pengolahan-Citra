@@ -52,7 +52,7 @@ def apply_dilation_erosion(image, operation_type):
         result_image = cv2.dilate(image, kernel, iterations=1)
     elif operation_type == "Erosion":
         result_image = cv2.erode(image, kernel, iterations=1)
-    elif operation_type == "Countour":
+    elif operation_type == "Contour":
         return apply_contour(image)
     else:
         result_image = image

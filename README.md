@@ -15,6 +15,7 @@ This project demonstrates fundamental digital image processing techniques throug
 ![App Screenshot](https://github.com/gopletzzz/Pengolahan-Citra/blob/main/assets/ui.jpeg)
 
 ---
+[View App Demo](https://imageprocessingx.streamlit.app/)
 
 ## 📌 Notes
 

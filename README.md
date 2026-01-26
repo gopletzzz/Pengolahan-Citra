@@ -12,7 +12,7 @@ This project demonstrates fundamental digital image processing techniques throug
 
 ## 🖼️ App Interface
 
-![App Screenshot](assets\ui.jpeg)
+![App Screenshot]([assets\ui.jpeg](https://github.com/gopletzzz/Pengolahan-Citra/blob/main/assets/ui.jpeg))
 
 ---
 
